@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="df5aa7293b10b2109c315f0f23e45a03" extends="task" label="Test" max_length="40" name="x_1776430_portal_test" type="collection"/>
+</database>
